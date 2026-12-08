@@ -6,7 +6,7 @@
     .bar { height: 26px; border-radius: 6px; color: #000; padding-left: 8px; }
 </style>
 
-<p nb-class="{active: this.active; 'is-off': !this.active}">Object: class → condition</p>
+<p nb-class="{active: this.active; is-off: !this.active}">Object: class → condition</p>
 <p nb-class="this.size">String: the value is the class</p>
 <p nb-class="[this.size; this.tone]">Array: several class expressions</p>
 <div class="bar" nb-style="width: this.width + '%'; background: this.color">{{ this.width }}%</div>
