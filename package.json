@@ -4,9 +4,6 @@
   "author": "Dmytro Tomayly",
   "license": "MIT",
   "private": true,
-  "nubond": {
-    "languageService": true
-  },
   "scripts": {
     "content": "node scripts/build-content.mjs",
     "check": "node scripts/build-content.mjs && tsc --noEmit -p tsconfig.json && tsc --noEmit -p content/tsconfig.json",
@@ -16,7 +13,8 @@
     "build": "parcel build src/index.html src/sandbox.html --no-source-maps --public-url ./"
   },
   "devDependencies": {
-    "@nubond/posthtml-value-interpolation": "^1.0.3",
+    "@nubond/parcel-validator-template": "^1.0.7",
+    "@nubond/posthtml-value-interpolation": "^1.0.5",
     "@parcel/transformer-inline-string": "^2.16.4",
     "@parcel/transformer-sass": "^2.16.4",
     "@parcel/transformer-typescript-tsc": "^2.16.4",
@@ -26,6 +24,6 @@
     "typescript": "6.0.2"
   },
   "dependencies": {
-    "nubond": "^1.0.12"
+    "nubond": "^1.0.23"
   }
 }
